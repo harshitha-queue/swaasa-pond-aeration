@@ -1,9 +1,9 @@
-# SWAASA: Smart IoT Retrofit for Fish Pond Aeration Management
+# SWAASA 2.0: Smart IoT Retrofit for Fish Pond Aeration Management
 Built for the MakeforMysore challenge (Fish Seed Farm, Budanur, Mandya).
 
 ## Live Links
 - **Software Dashboard:** https://aerator-watch--3542fhuy.preview.emergentagent.com/
-- **3D Hardware Simulation:** Open `budanur_aeration_3d.html` in any browser
+- - **3D Hardware Simulation (Live):** https://harshitha-queue.github.io/swaasa-pond-aeration/budanur_pond_aeration_3d_simulator.html
 - **Wokwi Circuit Simulation:** Use `sketch.ino` and `diagram.json` on wokwi.com
 
 ## What's Inside
